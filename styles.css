@@ -1,0 +1,64 @@
+/* From Uiverse.io by escannord */
+.shapegrid button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.circle-glare {
+  position: absolute;
+  top: 13px;
+  left: 43px;
+  height: 32px;
+  width: auto;
+  transform: rotate(20deg);
+}
+
+.shape__square {
+  width: 100px;
+  height: 100px;
+  background-color: #2200da;
+  box-shadow:
+    inset 12px 12px 10px 10px rgba(0, 0, 0, 0.158),
+    10px 10px 20px rgb(157 157 157),
+    inset -10px -10px 10px 10px rgb(36 42 249 / 93%);
+  border-radius: 25px;
+  position: relative;
+}
+.shape__square::after {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.842);
+  border-radius: 80% 20% 91% 9% / 48% 67% 33% 52%;
+  top: 40px;
+  left: 40px;
+}
+
+/* From Uiverse.io by escannord */
+.shape__circle {
+  width: 100px;
+  height: 100px;
+  background-color: rgba(64, 252, 95, 0.337);
+  box-shadow:
+    inset 10px 10px 10px 10px rgba(7, 158, 12, 0.158),
+    10px 10px 20px rgba(3, 43, 9, 0.492),
+    inset -10px -10px 10px 10px rgba(96, 236, 114, 0.897);
+  border-radius: 50%;
+  position: relative;
+}
+
+.shape__circle::after {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.226);
+  border-radius: 80% 20% 91% 9% / 48% 67% 33% 52%;
+  top: 40px;
+  left: 40px;
+}
